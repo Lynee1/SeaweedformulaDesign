@@ -1,0 +1,358 @@
+﻿form_id,property,value,sd,unit,method,source_location,read_from
+E177-F01,water holding capacity,96.21,0.96,%,see paper,Table 2 (p5),table
+E177-F01,L*,68.26,0.55,,see paper,Table 2 (p5),table
+E177-F01,a*,3.79,0.06,,see paper,Table 2 (p5),table
+E177-F01,b*,19.22,1.24,,see paper,Table 2 (p5),table
+E177-F01,hardness,1.58,0.16,N,TA.XT plus; P/05S probe; trigger 10 g; 2 mm/s; penetration 10 mm; 3x3 cm cylinder; gel held at room temperature 30 min,Table 2 (p5),table
+E177-F01,cohesiveness,-0.20,0.01,,TA.XT plus; P/05S probe; trigger 10 g; 2 mm/s; penetration 10 mm; 3x3 cm cylinder; gel held at room temperature 30 min; printed as negative value,Table 2 (p5),table
+E177-F01,structural recovery (G′),53.5,1.70,%,"step-strain oscillatory test, G′ recovery",Fig. 2 printed label (p7),figure
+E177-F01,IDDSI level,6,,IDDSI level,IDDSI fork/spoon pressure tests,text,text
+E177-F02,water holding capacity,97.20,2.46,%,see paper,Table 2 (p5),table
+E177-F02,L*,66.10,0.33,,see paper,Table 2 (p5),table
+E177-F02,a*,3.62,0.02,,see paper,Table 2 (p5),table
+E177-F02,b*,20.82,0.39,,see paper,Table 2 (p5),table
+E177-F02,hardness,1.77,0.17,N,TA.XT plus; P/05S probe; trigger 10 g; 2 mm/s; penetration 10 mm; 3x3 cm cylinder; gel held at room temperature 30 min,Table 2 (p5),table
+E177-F02,cohesiveness,-0.13,0.01,,TA.XT plus; P/05S probe; trigger 10 g; 2 mm/s; penetration 10 mm; 3x3 cm cylinder; gel held at room temperature 30 min; printed as negative value,Table 2 (p5),table
+E177-F02,structural recovery (G′),44.3,1.64,%,"step-strain oscillatory test, G′ recovery",Fig. 2 printed label (p7),figure
+E177-F02,IDDSI level,6,,IDDSI level,IDDSI fork/spoon pressure tests,text,text
+E177-F03,water holding capacity,99.75,0.43,%,see paper,Table 2 (p5),table
+E177-F03,L*,64.73,0.20,,see paper,Table 2 (p5),table
+E177-F03,a*,3.33,0.11,,see paper,Table 2 (p5),table
+E177-F03,b*,20.89,0.27,,see paper,Table 2 (p5),table
+E177-F03,hardness,1.82,0.04,N,TA.XT plus; P/05S probe; trigger 10 g; 2 mm/s; penetration 10 mm; 3x3 cm cylinder; gel held at room temperature 30 min,Table 2 (p5),table
+E177-F03,cohesiveness,-0.16,0.03,,TA.XT plus; P/05S probe; trigger 10 g; 2 mm/s; penetration 10 mm; 3x3 cm cylinder; gel held at room temperature 30 min; printed as negative value,Table 2 (p5),table
+E177-F03,structural recovery (G′),39.1,1.45,%,"step-strain oscillatory test, G′ recovery",Fig. 2 printed label (p7),figure
+E177-F03,IDDSI level,6,,IDDSI level,IDDSI fork/spoon pressure tests,text,text
+E177-F04,water holding capacity,98.90,1.06,%,see paper,Table 2 (p5),table
+E177-F04,L*,64.68,0.94,,see paper,Table 2 (p5),table
+E177-F04,a*,3.86,0.30,,see paper,Table 2 (p5),table
+E177-F04,b*,20.19,0.57,,see paper,Table 2 (p5),table
+E177-F04,hardness,1.74,0.12,N,TA.XT plus; P/05S probe; trigger 10 g; 2 mm/s; penetration 10 mm; 3x3 cm cylinder; gel held at room temperature 30 min,Table 2 (p5),table
+E177-F04,cohesiveness,-0.17,0.02,,TA.XT plus; P/05S probe; trigger 10 g; 2 mm/s; penetration 10 mm; 3x3 cm cylinder; gel held at room temperature 30 min; printed as negative value,Table 2 (p5),table
+E177-F04,structural recovery (G′),37.2,1.26,%,"step-strain oscillatory test, G′ recovery",Fig. 2 printed label (p7),figure
+E177-F04,IDDSI level,6,,IDDSI level,IDDSI fork/spoon pressure tests,text,text
+E180-F01,apparent viscosity,3.03,0.01,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",text (p8),text
+E180-F02,apparent viscosity,4,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F03,apparent viscosity,8,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F04,apparent viscosity,32,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F05,apparent viscosity,57,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F06,apparent viscosity,97,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F07,apparent viscosity,480,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F08,breaking stress,12.7,,×10³ N/m²,"RE2-3305B creep meter, φ3 mm plunger, 1 mm/s, strain 70%, 25 °C, container φ30x20 mm; not comparable with CAA compression",Fig. 6 (p11),figure
+E180-F09,breaking stress,21.2,,×10³ N/m²,"RE2-3305B creep meter, φ3 mm plunger, 1 mm/s, strain 70%, 25 °C, container φ30x20 mm; not comparable with CAA compression",Fig. 6 (p11),figure
+E180-F10,breaking stress,35.8,,×10³ N/m²,"RE2-3305B creep meter, φ3 mm plunger, 1 mm/s, strain 70%, 25 °C, container φ30x20 mm; not comparable with CAA compression",Fig. 6 (p11),figure
+E180-F11,apparent viscosity,4.10,0.00,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",text (p8),text
+E180-F12,apparent viscosity,5,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F13,apparent viscosity,8,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F14,apparent viscosity,40,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F15,apparent viscosity,94,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F16,apparent viscosity,110,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F17,apparent viscosity,863,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F18,breaking stress,12.0,,×10³ N/m²,"RE2-3305B creep meter, φ3 mm plunger, 1 mm/s, strain 70%, 25 °C, container φ30x20 mm; not comparable with CAA compression",Fig. 6 (p11),figure
+E180-F19,breaking stress,26.0,,×10³ N/m²,"RE2-3305B creep meter, φ3 mm plunger, 1 mm/s, strain 70%, 25 °C, container φ30x20 mm; not comparable with CAA compression",Fig. 6 (p11),figure
+E180-F20,breaking stress,38.0,,×10³ N/m²,"RE2-3305B creep meter, φ3 mm plunger, 1 mm/s, strain 70%, 25 °C, container φ30x20 mm; not comparable with CAA compression",Fig. 6 (p11),figure
+E180-F21,apparent viscosity,6.23,0.00,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",text (p8),text
+E180-F22,apparent viscosity,8,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F23,apparent viscosity,8,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F24,apparent viscosity,33,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F25,apparent viscosity,83,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F26,apparent viscosity,120,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F27,apparent viscosity,1122,,mPa·s,"TV-22 viscometer, M1 rotor, 100 rpm, 25 °C (not 50 s-1)",Fig. 5 (p10),figure
+E180-F28,breaking stress,12.3,,×10³ N/m²,"RE2-3305B creep meter, φ3 mm plunger, 1 mm/s, strain 70%, 25 °C, container φ30x20 mm; not comparable with CAA compression",Fig. 6 (p11),figure
+E180-F29,breaking stress,23.1,,×10³ N/m²,"RE2-3305B creep meter, φ3 mm plunger, 1 mm/s, strain 70%, 25 °C, container φ30x20 mm; not comparable with CAA compression",Fig. 6 (p11),figure
+E180-F30,breaking stress,34.9,,×10³ N/m²,"RE2-3305B creep meter, φ3 mm plunger, 1 mm/s, strain 70%, 25 °C, container φ30x20 mm; not comparable with CAA compression",Fig. 6 (p11),figure
+E181-F01,hardness,1.1,0.07,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F01,adhesiveness,0.10,0.01,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F01,cohesiveness,0.45,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F01,gumminess,0.5,0.02,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F02,hardness,2.6,0.12,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F02,adhesiveness,0.18,0.04,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F02,cohesiveness,0.35,0.04,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F02,gumminess,0.5,0.27,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F03,hardness,12.6,0.40,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F03,adhesiveness,0.80,0.02,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F03,cohesiveness,0.10,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F03,gumminess,1.3,0.02,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F04,hardness,29.1,0.50,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F04,adhesiveness,0.78,0.03,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F04,cohesiveness,0.08,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F04,gumminess,2.4,0.08,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F05,hardness,0.4,0.02,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F05,adhesiveness,0.06,0.01,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F05,cohesiveness,0.67,0.02,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F05,gumminess,0.3,0.01,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F06,hardness,2.6,0.16,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F06,adhesiveness,0.62,0.08,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F06,cohesiveness,0.34,0.02,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F06,gumminess,0.9,0.10,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F07,hardness,13.3,0.20,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F07,adhesiveness,1.35,0.05,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F07,cohesiveness,0.13,0.02,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F07,gumminess,1.7,0.02,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F08,hardness,32.5,0.26,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F08,adhesiveness,1.11,0.04,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F08,cohesiveness,0.10,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F08,gumminess,3.4,0.17,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F09,hardness,1.1,0.23,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F09,adhesiveness,0.44,0.01,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F09,cohesiveness,0.37,0.03,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F09,gumminess,0.4,0.04,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F10,hardness,13.8,0.66,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F10,adhesiveness,0.73,0.02,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F10,cohesiveness,0.17,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F10,gumminess,2.4,0.18,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F11,hardness,43.5,0.45,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F11,adhesiveness,1.57,0.05,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F11,cohesiveness,0.27,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F11,gumminess,11.8,0.33,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F12,hardness,74.0,0.74,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F12,adhesiveness,1.90,0.05,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F12,cohesiveness,0.21,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F12,gumminess,15.9,0.93,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F13,hardness,0.5,0.66,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F13,adhesiveness,0.05,0.01,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F13,cohesiveness,0.48,0.03,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F13,gumminess,0.2,0.02,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F14,hardness,3.2,0.21,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F14,adhesiveness,0.34,0.04,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F14,cohesiveness,0.28,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F14,gumminess,1.0,0.12,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F15,hardness,26.1,0.46,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F15,adhesiveness,0.83,0.09,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F15,cohesiveness,0.12,0.00,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F15,gumminess,3.2,0.05,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F16,hardness,88.1,0.74,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F16,adhesiveness,0.64,0.11,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F16,cohesiveness,0.11,0.00,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F16,gumminess,10.0,0.34,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F17,hardness,2.7,0.13,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F17,adhesiveness,0.10,0.01,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F17,cohesiveness,0.56,0.02,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F17,gumminess,1.5,0.01,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F18,hardness,20.3,0.33,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F18,adhesiveness,0.74,0.09,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F18,cohesiveness,0.54,0.03,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F18,gumminess,10.9,0.73,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F19,hardness,43.1,0.77,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F19,adhesiveness,1.43,0.16,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F19,cohesiveness,0.45,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F19,gumminess,19.3,0.59,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F20,hardness,2.6,0.08,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F20,adhesiveness,0.07,0.01,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F20,cohesiveness,0.41,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F20,gumminess,1.0,0.01,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F21,hardness,4.7,0.45,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F21,adhesiveness,1.12,0.12,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F21,cohesiveness,0.27,0.04,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F21,gumminess,4.0,0.64,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F22,hardness,32.9,0.82,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F22,adhesiveness,1.76,0.10,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F22,cohesiveness,0.20,0.03,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F22,gumminess,6.5,0.93,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 1 (p289),table
+E181-F23,hardness,7.0,0.13,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F23,adhesiveness,0.56,0.01,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F23,cohesiveness,0.25,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F23,gumminess,1.7,0.03,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F23,"suprahyoid EMG on swallowing, healthy adults 40-60 y (n=10)",0.305,0.103,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F23,"suprahyoid EMG on swallowing, healthy adults 60-70 y (n=10)",0.246,0.055,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F24,hardness,7.0,0.11,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F24,adhesiveness,0.62,0.01,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F24,cohesiveness,0.22,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F24,gumminess,1.4,0.07,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F24,"suprahyoid EMG on swallowing, healthy adults 40-60 y (n=10)",0.391,0.137,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F24,"suprahyoid EMG on swallowing, healthy adults 60-70 y (n=10)",0.198,0.073,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F25,hardness,7.0,0.23,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F25,adhesiveness,0.44,0.06,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F25,cohesiveness,0.51,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F25,gumminess,3.6,0.05,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F25,"suprahyoid EMG on swallowing, healthy adults 40-60 y (n=10)",0.262,0.085,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F25,"suprahyoid EMG on swallowing, healthy adults 60-70 y (n=10)",0.164,0.049,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F26,hardness,6.7,0.50,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F26,adhesiveness,0.78,0.04,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F26,cohesiveness,0.34,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F26,gumminess,2.2,0.18,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F26,"suprahyoid EMG on swallowing, healthy adults 40-60 y (n=10)",0.248,0.085,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F26,"suprahyoid EMG on swallowing, healthy adults 60-70 y (n=10)",0.225,0.076,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F27,hardness,6.8,0.10,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F27,adhesiveness,0.87,0.03,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F27,cohesiveness,0.24,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F27,gumminess,1.6,0.04,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F27,"suprahyoid EMG on swallowing, healthy adults 40-60 y (n=10)",0.433,0.102,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F27,"suprahyoid EMG on swallowing, healthy adults 60-70 y (n=10)",0.185,0.049,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F28,hardness,6.8,0.15,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F28,adhesiveness,0.92,0.06,×10³ J/m³,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F28,cohesiveness,0.35,0.01,,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F28,gumminess,2.4,0.10,×10³ N/m²,"RE2-33005 creep meter; gel cylinder 25 mm dia x 10 mm; polyacetal plunger 16 mm; strain 60%; 1 mm/s; two compressions; sample 13 °C; 3-5 measurements; dispersion is STANDARD ERROR, not SD",Table 2 (p290),table
+E181-F28,"suprahyoid EMG on swallowing, healthy adults 40-60 y (n=10)",0.341,0.137,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E181-F28,"suprahyoid EMG on swallowing, healthy adults 60-70 y (n=10)",0.197,0.074,mV,electromyography; dispersion as printed,Table 3 (p292),table
+E185-F01,water holding capacity,99.69,0.21,%,see paper,Table 3,table
+E185-F01,consistency,12039.21,2494.86,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 3,table
+E185-F01,firmness,609.43,67.31,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 3,table
+E185-F01,IDDSI level,4,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E185-F02,water holding capacity,98.24,0.71,%,see paper,Table 3,table
+E185-F02,consistency,8578.33,2065.76,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 3,table
+E185-F02,firmness,480.49,162.20,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 3,table
+E185-F02,IDDSI level,4,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E185-F03,water holding capacity,93.65,1.54,%,see paper,Table 3,table
+E185-F03,consistency,3018.56,588.12,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 3,table
+E185-F03,firmness,138.44,24.94,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 3,table
+E185-F03,water holding capacity,93.65,1.54,%,see paper,Table 4,table
+E185-F03,consistency,3018.60,588.12,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 4,table
+E185-F03,firmness,153.91,4.76,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 4,table
+E185-F03,L*,78.41,0.58,,see paper,Table 4,table
+E185-F03,a*,-0.29,0.06,,see paper,Table 4,table
+E185-F03,b*,14.54,0.19,,see paper,Table 4,table
+E185-F03,particle size,44.70,25.42,μm,see paper,Table 4,table
+E185-F03,IDDSI level,4,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E185-F04,water holding capacity,93.15,1.36,%,see paper,Table 3,table
+E185-F04,consistency,2565.65,597.03,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 3,table
+E185-F04,firmness,120.44,28.04,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 3,table
+E185-F04,IDDSI level,3,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E185-F05,water holding capacity,89.23,0.17,%,see paper,Table 4,table
+E185-F05,consistency,4326.81,168.62,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 4,table
+E185-F05,firmness,390.98,32.00,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 4,table
+E185-F05,L*,72.40,1.56,,see paper,Table 4,table
+E185-F05,a*,0.01,0.03,,see paper,Table 4,table
+E185-F05,b*,12.73,0.24,,see paper,Table 4,table
+E185-F05,particle size,153.82,52.35,μm,see paper,Table 4,table
+E185-F05,IDDSI level,not level 4 or 5,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E185-F06,water holding capacity,94.35,0.87,%,see paper,Table 4,table
+E185-F06,consistency,1972.41,55.23,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 4,table
+E185-F06,firmness,83.06,2.20,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 4,table
+E185-F06,L*,76.19,0.70,,see paper,Table 4,table
+E185-F06,a*,-0.19,0.06,,see paper,Table 4,table
+E185-F06,b*,14.61,0.11,,see paper,Table 4,table
+E185-F06,particle size,36.43,20.14,μm,see paper,Table 4,table
+E185-F06,IDDSI level,4,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E185-F07,water holding capacity,92.93,0.25,%,see paper,Table 4,table
+E185-F07,consistency,2101.70,31.60,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 4,table
+E185-F07,firmness,89.46,1.76,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 4,table
+E185-F07,L*,77.21,0.95,,see paper,Table 4,table
+E185-F07,a*,-0.13,0.04,,see paper,Table 4,table
+E185-F07,b*,14.78,0.14,,see paper,Table 4,table
+E185-F07,particle size,33.62,20.02,μm,see paper,Table 4,table
+E185-F07,IDDSI level,4,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E185-F08,water holding capacity,94.35,0.87,%,see paper,Table 5,table
+E185-F08,consistency,2351.20,29.40,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 5,table
+E185-F08,firmness,109.43,5.06,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 5,table
+E185-F08,L*,73.12,1.46,,see paper,Table 5,table
+E185-F08,a*,-0.81,0.08,,see paper,Table 5,table
+E185-F08,b*,12.77,0.26,,see paper,Table 5,table
+E185-F08,IDDSI level,4,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E185-F09,water holding capacity,95.85,0.40,%,see paper,Table 5,table
+E185-F09,consistency,2641.55,183.25,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 5,table
+E185-F09,firmness,113.94,6.71,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 5,table
+E185-F09,L*,75.27,3.69,,see paper,Table 5,table
+E185-F09,a*,-0.63,0.08,,see paper,Table 5,table
+E185-F09,b*,13.92,0.20,,see paper,Table 5,table
+E185-F09,IDDSI level,4,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E185-F09,viscosity at 50 s-1,~0.19,,Pa s−1 [as printed],"rheometer, 37 °C",text,text
+E185-F10,water holding capacity,96.79,0.68,%,see paper,Table 5,table
+E185-F10,consistency,2683.07,131.80,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 5,table
+E185-F10,firmness,111.88,6.53,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 5,table
+E185-F10,L*,78.26,1.49,,see paper,Table 5,table
+E185-F10,a*,-0.7,0.12,,see paper,Table 5,table
+E185-F10,b*,14.36,0.74,,see paper,Table 5,table
+E185-F10,IDDSI level,4,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E185-F11,water holding capacity,92.65,0.15,%,see paper,Table 5,table
+E185-F11,consistency,1743.38,125.00,g·s,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 5,table
+E185-F11,firmness,78.31,8.67,g,"TA-XT Plus back extrusion, A/BE 35 mm disc, 1 mm/s, trigger 5 g",Table 5,table
+E185-F11,L*,75.46,1.99,,see paper,Table 5,table
+E185-F11,a*,-0.71,0.09,,see paper,Table 5,table
+E185-F11,b*,12.88,0.32,,see paper,Table 5,table
+E185-F11,IDDSI level,4,,IDDSI level,IDDSI fork drip and spoon tilt,text/tables,text
+E192-F01,glutamic acid,0.53,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F01,aspartic acid,0.27,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F01,IMP,0.08,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F01,AMP,0.04,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F01,GMP,ND,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F01,equivalent umami concentration,6.6,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F01,sodium,2.1,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F01,pH,6.14,,,chemical analysis; see paper,Table 2,table
+E192-F02,glutamic acid,8.32,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F02,aspartic acid,0.27,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F02,IMP,0.06,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F02,AMP,0.05,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F02,GMP,ND,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F02,equivalent umami concentration,97.3,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F02,sodium,1.9,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F02,pH,6.15,,,chemical analysis; see paper,Table 2,table
+E192-F03,glutamic acid,1.51,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F03,aspartic acid,0.40,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F03,IMP,0.34,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F03,AMP,0.05,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F03,GMP,0.16,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F03,equivalent umami concentration,135.5,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F03,sodium,2.4,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F03,pH,6.14,,,chemical analysis; see paper,Table 2,table
+E192-F04,glutamic acid,0.41,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F04,aspartic acid,0.27,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F04,IMP,0.07,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F04,AMP,0.04,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F04,GMP,ND,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F04,equivalent umami concentration,6.2,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F04,sodium,2.3,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F04,pH,6.14,,,chemical analysis; see paper,Table 2,table
+E192-F05,glutamic acid,4.19,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F05,aspartic acid,0.26,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F05,IMP,0.17,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F05,AMP,0.05,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F05,GMP,0.01,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F05,equivalent umami concentration,108.9,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F05,sodium,2.1,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F05,pH,6.14,,,chemical analysis; see paper,Table 2,table
+E192-F06,glutamic acid,0.78,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F06,aspartic acid,0.30,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F06,IMP,0.20,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F06,AMP,0.10,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F06,GMP,0.06,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F06,equivalent umami concentration,34.7,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F06,sodium,2.3,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F06,pH,6.15,,,chemical analysis; see paper,Table 2,table
+E192-F07,glutamic acid,0.72,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F07,aspartic acid,0.41,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F07,IMP,0.08,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F07,AMP,0.05,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F07,GMP,0.01,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F07,equivalent umami concentration,11.5,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F07,sodium,2.8,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F07,pH,6.16,,,chemical analysis; see paper,Table 2,table
+E192-F08,glutamic acid,1.24,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F08,aspartic acid,0.74,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F08,IMP,0.04,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F08,AMP,0.10,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F08,GMP,ND,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F08,equivalent umami concentration,7.8,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F08,sodium,2.6,,g/kg wet,chemical analysis; see paper,Table 2,table
+E192-F08,pH,5.52,,,chemical analysis; see paper,Table 2,table
+E075-F01,pharyngeal contraction ratio,0.22,0.11,,"VFSS, 20 patients with dysphagia after radiotherapy, viscosity matched at 200±10 mPa·s (50 s-1); cited from Zhang et al. 2023, primary not opened","p5, p13",text
+E075-F02,pharyngeal contraction ratio,0.32,0.15,,"VFSS, 20 patients with dysphagia after radiotherapy, viscosity matched at 200±10 mPa·s (50 s-1); cited from Zhang et al. 2023, primary not opened","p5, p13",text
+E075-F03,yield stress,<2.0,,Pa,"cited from Dygle et al. 2026, primary not opened",p9,text
+E075-F04,IDDSI level,6,,IDDSI level,"fork pressure; cited from Paleekui et al. 2025, primary not opened",p14,text
+E075-F04,UDF level,2,,UDF level,"cited from Paleekui et al. 2025, primary not opened",p14,text
+E075-F05,IDDSI level,6,,IDDSI level,"fork pressure; cited from Paleekui et al. 2025, primary not opened",p14,text
+E075-F05,UDF level,4,,UDF level,"cited from Paleekui et al. 2025, primary not opened",p14,text
+E075-F07,hardness,10.9-25.8,,kPa,"cited from Dankar et al. 2018, primary not opened",p10,text
+E075-F08,hardness,10.0-22.7,,kPa,"cited from Dankar et al. 2018, primary not opened",p10,text
+E075-F09,IDDSI level,4,,IDDSI level,"fork drip and spoon tilt; cited from Jiang et al. 2024, primary not opened",p14,text
+E075-F10,IDDSI level,4,,IDDSI level,"fork drip and spoon tilt; cited from Jiang et al. 2024, primary not opened",p14,text
+E075-F11,IDDSI level,4,,IDDSI level,"fork drip and spoon tilt; cited from Jiang et al. 2024, primary not opened",p14,text
+E075-F12,IDDSI level,5-6,,IDDSI level,"cited from Yu et al. 2025, primary not opened",p14,text
+E075-F13,"hardness, 0 h",60.09,4.24,g,"cited from Rivero-Ramos et al. 2024, primary not opened",p12,text
+E075-F13,"hardness, 24 h",71.58,4.39,g,"cited from Rivero-Ramos et al. 2024, primary not opened",p12,text
+E075-F13,adhesion,164.85,27.69,g s−1 [as printed],"cited from Rivero-Ramos et al. 2024, primary not opened",p12,text
+E075-F13,cohesion,14.02,1.66,g,"cited from Rivero-Ramos et al. 2024, primary not opened",p12,text
+E075-F14,"hardness, 0 h",8.25,3.64,g,"cited from Rivero-Ramos et al. 2024, primary not opened",p12,text
+E075-F14,"hardness, 24 h",10.53,2.85,g,"cited from Rivero-Ramos et al. 2024, primary not opened",p12,text
+E075-F14,adhesion,61.18,1.86,g s−1 [as printed],"cited from Rivero-Ramos et al. 2024, primary not opened",p12,text
+E075-F14,cohesion,27.54,4.03,g,"cited from Rivero-Ramos et al. 2024, primary not opened",p12,text
+E075-F14,IDDSI level,5,,IDDSI level,"cited from Rivero-Ramos et al. 2024, primary not opened",p12,text
+E075-F15,hardness,929.34,,g,"cited from Tan et al. 2025, primary not opened",p9,text
+E075-F15,IDDSI level,6,,IDDSI level,"cited from Tan et al. 2025, primary not opened",p9,text
+E075-F16,hardness,538.73,12.16,g,"cited from Wang et al. 2024, primary not opened",p7,text
+E075-F16,adhesiveness,-56.24,1.93,g s,"cited from Wang et al. 2024, primary not opened",p7,text
+E075-F17,gel strength,293.02,,g,"cited from Z. Liu et al. 2024, primary not opened",p9,text
+E075-F17,yield stress,199.50,1.74,Pa,"cited from Z. Liu et al. 2024, primary not opened",p9,text
+E075-F18,yield stress,896.79,1.33,Pa,"cited from Z. Liu et al. 2024, primary not opened",p9,text
+E075-F19,gel strength,672.64,,g,"cited from Z. Liu et al. 2024, primary not opened",p9,text
+E178-F01,stability,84.98,,%,"cited from Dygle et al. 2026, primary not opened",p16,text
