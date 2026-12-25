@@ -1,0 +1,7 @@
+-r requirements.txt
+# Full pipeline (pipelines/), figures and tests; not needed by the web app
+pandas<3          # pipelines were verified with pandas 1.5
+matplotlib>=3.7
+pyomo>=6.6
+highspy>=1.5
+pytest>=7
